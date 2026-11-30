@@ -1,0 +1,87 @@
+{
+  "version": "5",
+  "specifiers": {
+    "jsr:@negrel/http-ece@0.7.0": "0.7.0",
+    "jsr:@negrel/webpush@0.5.0": "0.5.0",
+    "jsr:@std/assert@1": "1.0.19",
+    "jsr:@std/bytes@1": "1.0.6",
+    "jsr:@std/encoding@1": "1.0.11",
+    "jsr:@std/internal@^1.0.12": "1.0.14"
+  },
+  "jsr": {
+    "@negrel/http-ece@0.7.0": {
+      "integrity": "068e61ba6f52da5454051a283cc19621607f8dd6e74d55c01bb365b8c6644076",
+      "dependencies": [
+        "jsr:@std/bytes",
+        "jsr:@std/encoding"
+      ]
+    },
+    "@negrel/webpush@0.5.0": {
+      "integrity": "919ed5bf4d676923667c5278093f36ffb2efe7fe2f155b6d32723ea3b73fa693",
+      "dependencies": [
+        "jsr:@negrel/http-ece",
+        "jsr:@std/bytes",
+        "jsr:@std/encoding"
+      ]
+    },
+    "@std/assert@1.0.19": {
+      "integrity": "eaada96ee120cb980bc47e040f82814d786fe8162ecc53c91d8df60b8755991e",
+      "dependencies": [
+        "jsr:@std/internal"
+      ]
+    },
+    "@std/bytes@1.0.6": {
+      "integrity": "f6ac6adbd8ccd99314045f5703e23af0a68d7f7e58364b47d2c7f408aeb5820a"
+    },
+    "@std/encoding@1.0.11": {
+      "integrity": "e7cef2f0b3153bccc17431e7c864a1de03a4b6d9647389c43e08aaa775d37385"
+    },
+    "@std/internal@1.0.14": {
+      "integrity": "291516b3d4c35024d6ffbc0a9df5bf4c64116e05b50012cf846710152d2ffdf7"
+    }
+  },
+  "workspace": {
+    "packageJson": {
+      "dependencies": [
+        "npm:@eslint/js@^10.0.1",
+        "npm:@hookform/resolvers@^7.0.10",
+        "npm:@playwright/test@^1.65.1",
+        "npm:@supabase/supabase-js@^2.120.0",
+        "npm:@tailwindcss/vite@^4.3.5",
+        "npm:@tanstack/react-query@^5.108.4",
+        "npm:@testing-library/jest-dom@8",
+        "npm:@testing-library/react@^16.3.3",
+        "npm:@testing-library/user-event@^14.6.13",
+        "npm:@types/node@^26.6.11",
+        "npm:@types/react-dom@^19.3.0",
+        "npm:@types/react@^19.3.3",
+        "npm:@vitejs/plugin-react@^6.3.0",
+        "npm:@vitest/coverage-v8@^5.1.2",
+        "npm:browser-image-compression@^2.0.2",
+        "npm:deno@^2.9.6",
+        "npm:eslint-plugin-react-hooks@^7.1.1",
+        "npm:eslint-plugin-react-refresh@~0.5.8",
+        "npm:eslint@^10.16.0",
+        "npm:globals@^17.14.0",
+        "npm:heic2any@^0.0.4",
+        "npm:jsdom@^31.0.1",
+        "npm:msw@^3.0.8",
+        "npm:prettier@^3.10.1",
+        "npm:react-dom@^19.3.1",
+        "npm:react-hook-form@^7.92.0",
+        "npm:react-router@^8.5.3",
+        "npm:react@^19.3.1",
+        "npm:supabase@^3.4.0",
+        "npm:tailwindcss@^4.3.5",
+        "npm:typescript-eslint@^8.74.0",
+        "npm:typescript@^6.0.3",
+        "npm:vite-plugin-pwa@2",
+        "npm:vite@^8.4.0",
+        "npm:vitest@^5.1.2",
+        "npm:workbox-core@^7.4.1",
+        "npm:workbox-precaching@^7.4.1",
+        "npm:zod@^4.6.7"
+      ]
+    }
+  }
+}

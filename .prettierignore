@@ -1,0 +1,9 @@
+node_modules/
+dist/
+build/
+coverage/
+package-lock.json
+src/lib/database.types.ts
+specs/
+.specify/
+.claude/
