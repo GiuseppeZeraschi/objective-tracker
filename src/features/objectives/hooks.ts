@@ -1,9 +1,10 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { describeDbError, EVIDENCE_BUCKET, supabase } from '@/lib/supabase';
-import type { TablesUpdate, Views } from '@/lib/database.types';
+import type { TablesUpdate } from '@/lib/database.types';
+import type { ObjectiveOverviewRow } from '@/lib/db';
 
 /** An objective as returned by the objective_overview view (includes evidence_count). */
-export type Objective = Views<'objective_overview'>;
+export type Objective = ObjectiveOverviewRow;
 
 export const objectiveKeys = {
   all: ['objectives'] as const,
@@ -24,7 +25,7 @@ export function useObjectives(yearId: string | undefined) {
         .order('position', { ascending: true })
         .order('created_at', { ascending: true });
       if (error) throw new Error(describeDbError(error));
-      return data;
+      return data as Objective[]; // view columns are NOT NULL in practice (src/lib/db.ts)
     },
   });
 }
@@ -40,7 +41,7 @@ export function useObjective(id: string | undefined) {
         .eq('id', id!)
         .maybeSingle();
       if (error) throw new Error(describeDbError(error));
-      return data;
+      return data as Objective | null;
     },
   });
 }

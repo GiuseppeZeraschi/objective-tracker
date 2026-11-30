@@ -1,11 +1,11 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { describeDbError, EVIDENCE_BUCKET, supabase } from '@/lib/supabase';
-import type { Tables } from '@/lib/database.types';
+import type { EvidenceRow } from '@/lib/db';
 import { classifyLink } from '@/lib/classifyLink';
 import { extensionForType, type ProcessedImage } from '@/lib/images';
 import { objectiveKeys } from '@/features/objectives/hooks';
 
-export type EvidenceItem = Tables<'evidence_items'>;
+export type EvidenceItem = EvidenceRow;
 
 export const evidenceKeys = {
   all: ['evidence'] as const,
@@ -34,7 +34,7 @@ export function useEvidence(objectiveId: string | undefined) {
         .eq('objective_id', objectiveId!)
         .order('created_at', { ascending: false });
       if (error) throw new Error(describeDbError(error));
-      return data;
+      return data as EvidenceItem[]; // kind is limited by a CHECK constraint
     },
   });
 }

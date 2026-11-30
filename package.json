@@ -17,7 +17,8 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "test:functions": "deno test --allow-env --allow-net supabase/functions",
-    "db:types": "supabase gen types typescript --local > src/lib/database.types.ts"
+    "db:types": "supabase gen types typescript --local --schema public > src/lib/database.types.ts",
+    "db:types:remote": "supabase gen types typescript --remote --schema public > src/lib/database.types.ts"
   },
   "dependencies": {
     "@hookform/resolvers": "^7.0.10",
